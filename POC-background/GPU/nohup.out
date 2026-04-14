@@ -1,0 +1,520 @@
+INFO:     Started server process [4224]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:6006 (Press CTRL+C to quit)
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [4224]
+INFO:     Started server process [1404]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:6006 (Press CTRL+C to quit)
+============================================================
+🔧 DeepSeek-OCR 后端配置加载完成
+📁 模型路径:      /root/autodl-tmp/deepseek-ocr-http/deepseek-ocr
+🖥️  GPU 设备:     0
+⚙️  最大并发任务数: 10
+📂 工作区路径:    /root/autodl-tmp/deepseek-ocr-http/workspace
+============================================================
+INFO:     10.200.3.254:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     10.200.3.254:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1404]
+INFO:     Started server process [1203]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:6006 (Press CTRL+C to quit)
+============================================================
+🔧 DeepSeek-OCR 后端配置加载完成
+📁 模型路径:      /root/autodl-tmp/deepseek-ocr-http/deepseek-ocr
+🖥️  GPU 设备:     0
+⚙️  最大并发任务数: 10
+📂 工作区路径:    /root/autodl-tmp/deepseek-ocr-http/workspace
+============================================================
+📤 文件已保存: /root/autodl-tmp/deepseek-ocr-http/workspace/uploads/user_upload_20260223_132754_8a6d65d7.pdf (pdf)
+INFO:     10.200.3.254:0 - "POST /api/upload HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "GET /openapi.json HTTP/1.1" 200 OK
+📤 文件已保存: /root/autodl-tmp/deepseek-ocr-http/workspace/uploads/user_upload_20260223_133103_dd448553.pdf (pdf)
+INFO:     10.200.3.254:0 - "POST /api/upload HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_c0ffdbe8_20260223_133843_1b5e0250
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_c0ffdbe8_20260223_133843_1b5e0250
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 c0ffdbe8: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "GET /api/result/c0ffdbe8 HTTP/1.1" 200 OK
+INFO:     Started server process [2301]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 6006): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+============================================================
+🔧 DeepSeek-OCR 后端配置加载完成
+📁 模型路径:      /root/autodl-tmp/deepseek-ocr-http/deepseek-ocr
+🖥️  GPU 设备:     0
+⚙️  最大并发任务数: 10
+📂 工作区路径:    /root/autodl-tmp/deepseek-ocr-http/workspace
+============================================================
+INFO:     10.200.3.254:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     10.200.3.254:0 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "GET /openapi.json HTTP/1.1" 200 OK
+📤 文件已保存: /root/autodl-tmp/deepseek-ocr-http/workspace/uploads/user_upload_20260223_134710_c16c7b33.pdf (pdf)
+INFO:     10.200.3.254:0 - "POST /api/upload HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_cea44a49_20260223_134736_e30464da
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_cea44a49_20260223_134736_e30464da
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 cea44a49: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+INFO:     Started server process [2531]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 6006): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+============================================================
+🔧 DeepSeek-OCR 后端配置加载完成
+📁 模型路径:      /root/autodl-tmp/deepseek-ocr-http/deepseek-ocr
+🖥️  GPU 设备:     0
+⚙️  最大并发任务数: 10
+📂 工作区路径:    /root/autodl-tmp/deepseek-ocr-http/workspace
+============================================================
+INFO:     Started server process [3498]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 6006): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+============================================================
+🔧 DeepSeek-OCR 后端配置加载完成
+📁 模型路径:      /root/autodl-tmp/deepseek-ocr-http/deepseek-ocr
+🖥️  GPU 设备:     0
+⚙️  最大并发任务数: 10
+📂 工作区路径:    /root/autodl-tmp/deepseek-ocr-http/workspace
+============================================================
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_3f6c30c6_20260223_134738_bf20f943
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_3f6c30c6_20260223_134738_bf20f943
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 3f6c30c6: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "GET /api/result/3f6c30c6 HTTP/1.1" 200 OK
+INFO:     Started server process [3569]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 6006): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+============================================================
+🔧 DeepSeek-OCR 后端配置加载完成
+📁 模型路径:      /root/autodl-tmp/deepseek-ocr-http/deepseek-ocr
+🖥️  GPU 设备:     0
+⚙️  最大并发任务数: 10
+📂 工作区路径:    /root/autodl-tmp/deepseek-ocr-http/workspace
+============================================================
+INFO:     10.200.3.254:0 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "GET /openapi.json HTTP/1.1" 200 OK
+📤 文件已保存: /root/autodl-tmp/deepseek-ocr-http/workspace/uploads/user_upload_20260223_142032_0eca16e7.pdf (pdf)
+INFO:     10.200.3.254:0 - "POST /api/upload HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_fa2c7d1f_20260223_142051_ec72a257
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_fa2c7d1f_20260223_142051_ec72a257
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 fa2c7d1f: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "GET /api/result/fa2c7d1f HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     10.200.3.254:0 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "GET /openapi.json HTTP/1.1" 200 OK
+📤 文件已保存: /root/autodl-tmp/deepseek-ocr-http/workspace/uploads/user_upload_20260223_142321_14fe19f6.pdf (pdf)
+INFO:     10.200.3.254:0 - "POST /api/upload HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_a978caf1_20260223_142344_3269f819
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_a978caf1_20260223_142344_3269f819
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 a978caf1: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_593c5e1d_20260223_142446_4d12c9a4
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_593c5e1d_20260223_142446_4d12c9a4
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 593c5e1d: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "GET /api/result/593c5e1d HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "GET /api/result/fa2c7d1f HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_131e3b67_20260223_143442_5ac57b09
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_131e3b67_20260223_143442_5ac57b09
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 131e3b67: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "GET /api/result/fa2c7d1f HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_f15613d3_20260223_143449_eb2209aa
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_f15613d3_20260223_143449_eb2209aa
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 f15613d3: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_0cfba12c_20260223_143449_ff8f734a
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_0cfba12c_20260223_143449_ff8f734a
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 0cfba12c: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_20a453f3_20260223_143450_a547cf84
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_20a453f3_20260223_143450_a547cf84
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 20a453f3: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_85881993_20260223_143450_a646f0ae
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_85881993_20260223_143450_a646f0ae
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 85881993: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_46b72bbf_20260223_143450_8f357633
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_46b72bbf_20260223_143450_8f357633
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 46b72bbf: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_b552784f_20260223_143450_7fb9492e
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_b552784f_20260223_143450_7fb9492e
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 b552784f: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_9c75f8f7_20260223_143450_c3c29286
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_9c75f8f7_20260223_143450_c3c29286
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 9c75f8f7: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_7828858f_20260223_143450_6be48c52
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_7828858f_20260223_143450_6be48c52
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 7828858f: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_67b62191_20260223_143451_6391c0fb
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_67b62191_20260223_143451_6391c0fb
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 67b62191: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_1f43c2b4_20260223_143451_848f599e
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_1f43c2b4_20260223_143451_848f599e
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 1f43c2b4: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_94a5246f_20260223_143451_d9c51248
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_94a5246f_20260223_143451_d9c51248
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 94a5246f: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_8c1a8e92_20260223_143451_1e129027
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_8c1a8e92_20260223_143451_1e129027
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 8c1a8e92: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_e52d602a_20260223_143451_057a2804
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_e52d602a_20260223_143451_057a2804
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 e52d602a: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_2c455b8b_20260223_143452_1f5f0459
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_2c455b8b_20260223_143452_1f5f0459
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 2c455b8b: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     10.200.3.254:0 - "GET /doc HTTP/1.1" 404 Not Found
+INFO:     10.200.3.254:0 - "GET /doc HTTP/1.1" 404 Not Found
+INFO:     10.200.3.254:0 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     Started server process [4111]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 6006): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+============================================================
+🔧 DeepSeek-OCR 后端配置加载完成
+📁 模型路径:      /root/autodl-tmp/deepseek-ocr-http/deepseek-ocr
+🖥️  GPU 设备:     0
+⚙️  最大并发任务数: 10
+📂 工作区路径:    /root/autodl-tmp/deepseek-ocr-http/workspace
+============================================================
+INFO:     Started server process [4133]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 6006): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+============================================================
+🔧 DeepSeek-OCR 后端配置加载完成
+📁 模型路径:      /root/autodl-tmp/deepseek-ocr-http/deepseek-ocr
+🖥️  GPU 设备:     0
+⚙️  最大并发任务数: 10
+📂 工作区路径:    /root/autodl-tmp/deepseek-ocr-http/workspace
+============================================================
+INFO:     10.200.3.254:0 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "GET /openapi.json HTTP/1.1" 200 OK
+📤 文件已保存: /root/autodl-tmp/deepseek-ocr-http/workspace/uploads/user_upload_20260223_144403_0a3a83c7.pdf (pdf)
+INFO:     10.200.3.254:0 - "POST /api/upload HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_8c739c9e_20260223_144432_d3846700
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_8c739c9e_20260223_144432_d3846700
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 8c739c9e: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "GET /api/result/8c739c9e HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "GET /api/result/2c455b8b HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_b0319683_20260223_144558_78ea743f
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_b0319683_20260223_144558_78ea743f
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 b0319683: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "GET /api/progress/b0319683 HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_37ad40f4_20260223_145304_869a3964
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_37ad40f4_20260223_145304_869a3964
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 37ad40f4: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "GET /openapi.json HTTP/1.1" 200 OK
+📤 文件已保存: /root/autodl-tmp/deepseek-ocr-http/workspace/uploads/user_upload_20260223_145345_e761f018.pdf (pdf)
+INFO:     10.200.3.254:0 - "POST /api/upload HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_6f170a1d_20260223_145421_83679bb2
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_6f170a1d_20260223_145421_83679bb2
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 6f170a1d: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "GET /api/progress/37ad40f4 HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "GET /openapi.json HTTP/1.1" 200 OK
+📤 文件已保存: /root/autodl-tmp/deepseek-ocr-http/workspace/uploads/user_upload_20260223_145733_fac0b1eb.pdf (pdf)
+INFO:     10.200.3.254:0 - "POST /api/upload HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_79d30928_20260223_145814_c970738f
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_79d30928_20260223_145814_c970738f
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 79d30928: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "GET /api/progress/79d30928 HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     10.200.3.254:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_60eef9ca_20260223_151447_8865abc3
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_60eef9ca_20260223_151447_8865abc3
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 60eef9ca: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "GET /api/progress/79d30928 HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_5fd5a9d9_20260223_151500_941ac4a1
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_5fd5a9d9_20260223_151500_941ac4a1
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 5fd5a9d9: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_c7edc64d_20260223_151501_f64a98b0
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_c7edc64d_20260223_151501_f64a98b0
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 c7edc64d: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "GET /api/progress/79d30928 HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "GET /api/progress/79d30928 HTTP/1.1" 200 OK
+INFO:     10.200.3.254:0 - "POST /api/start HTTP/1.1" 200 OK
+📁 已创建结果目录: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_8ddbbaf7_20260223_151559_3deccaab
+✅ 临时覆盖 config.py 成功：/root/autodl-tmp/deepseek-ocr-http/config.py
+🚀 启动 DeepSeek OCR 任务 (PDF)
+📄 使用脚本: /root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py
+📁 输出路径: /root/autodl-tmp/deepseek-ocr-http/workspace/results/ocr_task_8ddbbaf7_20260223_151559_3deccaab
+Traceback (most recent call last):
+File "/root/autodl-tmp/deepseek-ocr-http/run_dpsk_ocr_pdf.py", line 2, in <module>
+import fitz
+ModuleNotFoundError: No module named 'fitz'
+❌ 任务异常 8ddbbaf7: DeepSeek OCR 执行失败
+INFO:     10.200.3.254:0 - "GET /api/progress/8ddbbaf7 HTTP/1.1" 200 OK
+/root/miniconda3/envs/deepseek-ocr/lib/python3.12/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.3) or chardet (7.4.0.post2)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+============================================================
+🔧 DeepSeek-OCR 后端配置加载完成
+📁 模型路径:      /root/autodl-tmp/deepseek-ocr-http/deepseek-ocr
+🖥️  GPU 设备:     0
+⚙️  最大并发任务数: 10
+📂 工作区路径:    /root/autodl-tmp/deepseek-ocr-http/workspace
+============================================================
+Traceback (most recent call last):
+  File "/root/autodl-tmp/deepseek-ocr-http/main.py", line 28, in <module>
+    from FlagEmbedding import BGEM3FlagModel
+  File "/root/miniconda3/envs/deepseek-ocr/lib/python3.12/site-packages/FlagEmbedding/__init__.py", line 1, in <module>
+    from .abc.inference import *
+  File "/root/miniconda3/envs/deepseek-ocr/lib/python3.12/site-packages/FlagEmbedding/abc/inference/__init__.py", line 1, in <module>
+    from .AbsEmbedder import AbsEmbedder
+  File "/root/miniconda3/envs/deepseek-ocr/lib/python3.12/site-packages/FlagEmbedding/abc/inference/AbsEmbedder.py", line 12, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
